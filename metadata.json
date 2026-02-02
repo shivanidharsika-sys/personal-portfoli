@@ -1,0 +1,9 @@
+
+{
+  "name": "Modern Personal Portfolio",
+  "description": "A high-end, responsive personal portfolio website featuring smooth scrolling, skills visualization, project showcase, and an integrated AI assistant using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
